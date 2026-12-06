@@ -1,0 +1,108 @@
+﻿/* Custom styles for Armaan's portfolio */
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background-color: #f8f7f4;
+  color: #1f2421;
+  line-height: 1.65;
+}
+
+h1, h2, h3, .navbar-brand {
+  font-family: Georgia, "Times New Roman", serif;
+}
+
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #2d5a43;
+  outline-offset: 2px;
+}
+
+.site-nav {
+  background-color: #ffffff;
+  border-bottom: 1px solid #e2e4df;
+}
+
+.btn-accent {
+  background-color: #2d5a43;
+  border-color: #2d5a43;
+  color: #ffffff;
+}
+
+.btn-accent:hover {
+  background-color: #214432;
+  border-color: #214432;
+  color: #ffffff;
+}
+
+.btn-outline-accent {
+  border-color: #2d5a43;
+  color: #2d5a43;
+}
+
+.btn-outline-accent:hover {
+  background-color: #2d5a43;
+  color: #ffffff;
+}
+
+@keyframes simpleFade {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.page-intro {
+  padding: 3.5rem 0 2.5rem;
+  border-bottom: 1px solid #e2e4df;
+  animation: simpleFade 0.5s ease-in;
+}
+
+.work-card {
+  background-color: #ffffff;
+  border: 1px solid #dcdfd9;
+  border-radius: 8px;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.work-card:hover {
+  border-color: #2d5a43;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+.tech-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  padding: 0.2rem 0.65rem;
+  margin: 0.2rem 0.25rem 0.2rem 0;
+  background-color: #eceee9;
+  color: #2c3531;
+  border-radius: 4px;
+}
+
+.site-footer {
+  background-color: #ffffff;
+  border-top: 1px solid #e2e4df;
+  padding: 1.75rem 0;
+  font-size: 0.92rem;
+  color: #555d58;
+}
+
+.site-footer a {
+  color: #2d5a43;
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 767.98px) {
+  .page-intro {
+    padding: 2.25rem 0 1.75rem;
+  }
+
+  .profile-pic {
+    max-width: 210px;
+    margin-top: 1rem;
+  }
+}

@@ -1,0 +1,7 @@
+﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 340" role="img" aria-label="Monthly Expense Log">
+  <rect width="600" height="340" fill="#f2efe9"/>
+  <rect x="36" y="36" width="528" height="268" rx="8" fill="#ffffff" stroke="#d6dad4" stroke-width="2"/>
+  <line x1="36" y1="82" x2="564" y2="82" stroke="#e5e7eb" stroke-width="2"/>
+  <text x="60" y="65" font-family="Consolas, monospace" font-size="14" fill="#6b7280">html-tables / css3</text>
+  <text x="300" y="195" text-anchor="middle" font-family="Georgia, serif" font-size="28" fill="#1f2421">Monthly Expense Log</text>
+</svg>
